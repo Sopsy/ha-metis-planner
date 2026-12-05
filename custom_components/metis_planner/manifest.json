@@ -1,0 +1,16 @@
+{
+  "domain": "metis_planner",
+  "name": "Metis Planner",
+  "after_dependencies": ["calendar", "frontend", "http"],
+  "categories": ["energy.energy_prices", "energy.solar_batteries"],
+  "codeowners": ["@Sopsy"],
+  "config_flow": true,
+  "dependencies": ["nordpool"],
+  "documentation": "https://github.com/Sopsy/ha-metis-planner",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/Sopsy/ha-metis-planner/issues",
+  "requirements": ["highspy>=1.16.1,<2"],
+  "single_config_entry": true,
+  "version": "0.2.0"
+}
